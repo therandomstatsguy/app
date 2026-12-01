@@ -13,7 +13,7 @@
    launch behind; version.json (never cached, below) is what lets the page
    notice that and offer the reader an update. */
 
-var CACHE = 'rsg-202611302133';
+var CACHE = 'rsg-202612011100';
 var SHELL = [
   './',
   './index.html',
